@@ -1,6 +1,6 @@
 ---
 layout: post
-title: An Incrementalists Woes
+title: An Incrementalist's Woes
 excerpt_separator: <!--more-->
 ---
 
