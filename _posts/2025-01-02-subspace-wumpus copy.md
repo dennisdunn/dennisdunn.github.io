@@ -1,6 +1,6 @@
 ---
 layout: post
-title: CodeMash Lightening Talk
+title: CodeMash Lightning Talk
 subtitle: CodeMash 2025
 ---
 I'll be attending [CodeMash 2025](https://codemash.org) in January and I've signed up for a lightning talk.
